@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <script src="https://unpkg.com/axios@1.1.2/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <form id="search-form">
+        <input type="text" id="city-input" placeholder="Enter a city" required />
+        <input type="submit" value="Search" />
+    </form>
+
+    <h1 id="city-name">Cape Town</h1>
+
+    <p id="weather-info">
+        <span id="current-date"></span>, moderate rain
+        <br />
+        Humidity: <strong>87%</strong>, Wind: <strong>10 km/h</strong>
+        <br /><br />
+        ☀️ <span id="temperature">14</span>°C
+    </p>
+
+    <ul>
+        <li>
+            <div class="forecast-day">Sun</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+
+        <li>
+            <div class="forecast-day">Mon</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+
+        <li>
+            <div class="forecast-day">Tue</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+
+        <li>
+            <div class="forecast-day">Wed</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+
+        <li>
+            <div class="forecast-day">Thu</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+
+        <li>
+            <div class="forecast-day">Fri</div>
+            ⛅️ <br />
+            <strong>14°C</strong> - 18°C
+        </li>
+    </ul>
+
+    <footer>This project was coded by Shudu Hadi</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
